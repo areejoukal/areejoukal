@@ -90,6 +90,6 @@ Payment starts with 30%. You then see a prototype and request changes before pay
 - **Instagram:** https://www.instagram.com/areejoukal/
 - **Mostaql:** https://mostaql.com/u/areejoukal
 - **Khamsat:** https://khamsat.com/user/areejoukal
-- **Threads:** https://www.threads.net/@areejoukal
+- **LinkedIn:** https://www.linkedin.com/in/areejoukal/
 
 Send me your idea in two sentences through my website, and I will reply myself within two hours.
